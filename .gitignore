@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+output.txt
+stress_results.txt
+reproduce_lagna.py
+debug_ascendant.py
